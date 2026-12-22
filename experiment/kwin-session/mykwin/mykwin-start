@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+
+
+function mykwin_start_no_shortcuts () {
+
+	export XDG_SESSION_TYPE=wayland XDG_CURRENT_DESKTOP=KDE QT_QPA_PLATFORMTHEME=kde
+	/usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed \
+		kwin_wayland --drm --xwayland --locale1 --no-lockscreen --no-global-shortcuts --no-kactivities \
+		--exit-with-session /usr/bin/mykwin-session
+
+}
+
+
+function mykwin_start_yes_shortcuts () {
+
+	export XDG_SESSION_TYPE=wayland XDG_CURRENT_DESKTOP=KDE QT_QPA_PLATFORMTHEME=kde
+	/usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed \
+		kwin_wayland --drm --xwayland --locale1 --no-lockscreen --no-kactivities \
+		--exit-with-session /usr/bin/mykwin-session
+
+}
+
+
+function mykwin_start () {
+
+	#mykwin_start_no_shortcuts
+
+	mykwin_start_yes_shortcuts
+
+}
+
+
+
+
+function __main__ () {
+
+	mykwin_start
+
+}
+
+__main__

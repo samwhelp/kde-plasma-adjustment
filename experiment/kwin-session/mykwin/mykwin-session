@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+
+
+function mykwin_session () {
+
+	#xfce4-terminal
+
+	konsole
+
+}
+
+
+
+
+function __main__ () {
+
+	mykwin_session
+
+}
+
+__main__
