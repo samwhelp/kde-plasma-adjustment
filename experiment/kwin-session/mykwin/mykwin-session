@@ -3,9 +3,9 @@
 
 function mykwin_session () {
 
-	#xfce4-terminal
+	#exec xfce4-terminal
 
-	konsole
+	exec konsole
 
 }
 
