@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+
+
+function myplasma_start_default () {
+
+	exec /usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland
+
+}
+
+
+function myplasma_start_other_shell_package () {
+
+	##
+	## /usr/share/plasma/shells/org.kde.plasma.desktop-test
+	##
+
+	export PLASMA_DEFAULT_SHELL=org.kde.plasma.mobileshell-test
+
+	exec /usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland
+
+}
+
+
+
+
+
+function myplasma_start () {
+
+	#myplasma_start_default
+
+	myplasma_start_other_shell_package
+
+}
+
+
+
+
+function __main__ () {
+
+	myplasma_start
+
+}
+
+__main__
