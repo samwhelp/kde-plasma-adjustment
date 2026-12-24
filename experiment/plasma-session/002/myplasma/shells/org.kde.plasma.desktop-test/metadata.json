@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Shell",
+    "KPlugin": {
+        "Id": "org.kde.plasma.desktop-test",
+        "Icon": "user-desktop",
+        "Version": "",
+        "Category": "",
+        "License": "MIT",
+        "Website": "https://github.com/samwhelp/kde-plasma-adjustment",
+        "Name": "Desktop",
+        "Name[zh_TW]": "桌面",
+        "Description": "Desktop view furniture",
+        "Description[zh_TW]": "桌面檢視設備",
+        "Authors": [
+            {
+                "Email": "dev@home.heaven",
+                "Name": "Developer",
+                "Name[zh_TW]": "開發者"
+            }
+        ]
+    },
+    "Keywords": "",
+    "X-KDE-ParentApp": "org.kde.plasmashell",
+    "X-Plasma-APIVersion": "2"
+}
