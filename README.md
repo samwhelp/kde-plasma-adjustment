@@ -65,6 +65,7 @@
 | Experiment |
 | ---------- |
 | [kwin-session](https://github.com/samwhelp/kde-plasma-adjustment/tree/main/experiment/kwin-session/mykwin) |
+| [plasma-session](https://github.com/samwhelp/kde-plasma-adjustment/tree/main/experiment/plasma-session) |
 
 
 
